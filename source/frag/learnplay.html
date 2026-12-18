@@ -1,0 +1,240 @@
+<!--@before:tune-->
+  <section id="ear" data-tab="learn">
+    <div class="sec-head">
+      <span class="eyebrow">Learn · Tuning basics</span>
+      <h2>What "in tune" sounds like</h2>
+      <p>A guitar that is out of tune sounds wrong even when you play the right notes. Before you turn a single peg, train your ear with this demo. It plays two notes that are close together.</p>
+    </div>
+    <div class="panel">
+      <div class="row">
+        <button id="earSame" type="button" aria-pressed="false">Two matching notes</button>
+        <button id="earOff" type="button" aria-pressed="false">Two notes slightly apart</button>
+        <button id="earSweep" type="button" aria-pressed="false">Slide into tune</button>
+      </div>
+      <div class="wobble" aria-live="polite">
+        <div class="wb-num mono" id="earBeat">0.0</div>
+        <div class="wb-lbl" id="earMsg">Press a button and listen.</div>
+      </div>
+      <div class="meter" aria-hidden="true"><div id="earBar"></div></div>
+      <ul class="ticks">
+        <li><strong>Matching notes</strong> sound smooth and steady, like one note.</li>
+        <li><strong>Notes slightly apart</strong> make a slow "wah-wah-wah" pulse. The number above is how many pulses you hear each second.</li>
+        <li><strong>Slide into tune</strong> starts out pulsing quickly. The pulse slows down and disappears when the two notes meet. That is exactly what happens when you turn a peg toward the right pitch.</li>
+      </ul>
+      <p class="tip">When you tune a real string, you are listening for the pulse to slow down and stop. Slower pulse means you are getting closer.</p>
+    </div>
+  </section>
+
+  <section id="tuneSteps" data-tab="learn">
+    <div class="sec-head">
+      <span class="eyebrow">Learn · Tuning basics</span>
+      <h2>How to tune, step by step</h2>
+      <p>The six strings from thickest to thinnest are E, A, D, G, B, E. A handy phrase is "Eddie Ate Dynamite, Good Bye Eddie". The thickest string is string 6 and the thinnest is string 1.</p>
+    </div>
+    <div class="hold-grid">
+      <article class="panel hold">
+        <h3>Using the tuner</h3>
+        <ol class="steps">
+          <li>Clip a tuner onto the headstock (the part with the pegs), or open a tuner app and place the phone close to the guitar.</li>
+          <li>Pluck one open string and let it ring. Do not press any fret.</li>
+          <li>The tuner shows the note it hears. It also shows whether you are too low (flat) or too high (sharp).</li>
+          <li>Turn the peg slowly until the tuner shows the note you want, centered, in green.</li>
+          <li>Move to the next string. Check all six again at the end, because tuning one string can shift the others slightly.</li>
+        </ol>
+      </article>
+      <article class="panel hold">
+        <h3>Turning the pegs safely</h3>
+        <ul class="ticks">
+          <li>Tightening a string raises its pitch. Loosening it lowers the pitch.</li>
+          <li>Not sure which way to turn? Pluck the string, turn the peg a tiny bit and pluck again. If it got lower, turn the other way.</li>
+          <li>Turn slowly, a small amount at a time. Fast turns overshoot, and an over-tightened string can snap.</li>
+          <li>Always finish by coming up to the note from below. If you go too high, loosen past the note and tighten up to it again. This keeps the string from slipping.</li>
+          <li>Stop and check the string if a peg feels stuck, or if a string looks bent or frayed.</li>
+        </ul>
+      </article>
+      <article class="panel hold">
+        <h3>New strings and slipping tuning</h3>
+        <ul class="ticks">
+          <li>New strings stretch for the first few days, so they go flat again quickly. This is normal.</li>
+          <li>Gently pull each new string away from the fretboard a few times, then retune. Repeat until it holds.</li>
+          <li>Tune at the start of every practice session. Temperature and humidity change the pitch too.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+<!--@before:notes-->
+  <section id="alphabet" data-tab="learn">
+    <div class="sec-head">
+      <span class="eyebrow">Learn · Notes</span>
+      <h2>The musical alphabet</h2>
+      <p>Music uses only seven letters: A B C D E F G. After G, the pattern starts again at A. Between most letters there is an extra note called a sharp (written #), which sits one step higher than the letter before it.</p>
+    </div>
+    <div class="panel">
+      <p class="muted" style="font-size:0.95rem">Each button below is one fret on the A string. Fret 0 is the open string. Each fret up is one step higher. Tap them in order to hear the notes climb.</p>
+      <div class="alpha-wrap"><div class="alpha" id="alphaStrip" role="group" aria-label="Notes on the A string from the open string to fret 12"></div></div>
+      <div class="row">
+        <button id="alphaRun" type="button" class="primary">Play all 13 in a row</button>
+        <span class="mono muted" id="alphaOut">Tap a note</span>
+      </div>
+      <ul class="ticks">
+        <li>One step on the guitar is one fret. Musicians call this a half step or semitone.</li>
+        <li>There is no sharp between B and C, or between E and F. On the guitar those notes are simply one fret apart.</li>
+        <li>Fret 12 is the same note as the open string, only higher. That distance is called an octave. This is why the strings look the same again after fret 12.</li>
+        <li>A sharp can also be written as a flat. C# and Db are the same note.</li>
+      </ul>
+    </div>
+  </section>
+
+<!--@before:chords-->
+  <section id="majmin" data-tab="learn">
+    <div class="sec-head">
+      <span class="eyebrow">Learn · Chords</span>
+      <h2>Major and minor chords</h2>
+      <p>Most chords are either major or minor. Major chords usually sound bright and open. Minor chords usually sound darker and more serious. A chord with a small "m" after the letter, like Em or Am, is minor.</p>
+    </div>
+    <div class="compare" id="mmGrid"></div>
+  </section>
+
+<!--@before:strum-->
+  <section id="rhythm" data-tab="play">
+    <div class="sec-head">
+      <span class="eyebrow">Play · Rhythm</span>
+      <h2>Rhythm basics</h2>
+      <p>Rhythm is keeping a steady pulse, like walking at an even pace. Good rhythm matters more than playing fast or hitting every note.</p>
+    </div>
+    <div class="panel">
+      <ul class="ticks">
+        <li><strong>Beat:</strong> one pulse. It is what you tap your foot to.</li>
+        <li><strong>Tempo:</strong> how fast the beats come, measured in beats per minute (bpm). 60 bpm is one beat every second.</li>
+        <li><strong>Bar:</strong> a group of beats. Most songs here use four beats in a bar, counted "1, 2, 3, 4". The first beat is the strongest.</li>
+      </ul>
+      <div class="beats" id="metBeats" aria-hidden="true"><div class="bt">1</div><div class="bt">2</div><div class="bt">3</div><div class="bt">4</div></div>
+      <div class="row">
+        <label for="metBpm" class="muted">Speed</label>
+        <button id="metDown" class="small" type="button" aria-label="Slower by 5">−5</button>
+        <input type="range" id="metBpm" min="40" max="140" value="70">
+        <button id="metUp" class="small" type="button" aria-label="Faster by 5">+5</button>
+        <span class="bpm" id="metOut">70 bpm</span>
+      </div>
+      <div class="row">
+        <button id="metGo" class="primary" type="button">Start metronome</button>
+      </div>
+      <p class="tip">Count out loud with the clicks: "1, 2, 3, 4". Then tap your foot or clap on each click. Once that feels easy, strum one open string on every click.</p>
+    </div>
+  </section>
+
+  <section id="strumhow" data-tab="play">
+    <div class="sec-head">
+      <span class="eyebrow">Play · Strumming</span>
+      <h2>How to strum</h2>
+      <p>A strum is a sweep of the pick across the strings. A down strum moves toward the floor. An up strum moves toward the ceiling.</p>
+    </div>
+    <div class="hold-grid">
+      <article class="panel hold">
+        <h3>Technique</h3>
+        <ul class="ticks">
+          <li>Strum from the wrist with a loose swing, like shaking water off your fingers. Keep your elbow quiet.</li>
+          <li>Rest your forearm lightly on the edge of the guitar body.</li>
+          <li>Strum over the sound hole, where the guitar sounds fullest.</li>
+          <li>Keep the arm moving down and up even when you skip a string pass. The motion stays steady and only the contact changes.</li>
+          <li>Start with soft strokes. Loud and tense is the most common beginner habit.</li>
+        </ul>
+        <a class="vidlink" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=guitar+strumming+for+beginners+down+up">Watch strumming on video</a>
+      </article>
+      <article class="panel hold">
+        <h3>Listen and watch</h3>
+        <div class="row">
+          <label for="shChord" class="muted">Chord</label><select id="shChord"></select>
+          <label for="shPat" class="muted">Pattern</label><select id="shPat"></select>
+        </div>
+        <div class="stepper" id="shSteps" aria-hidden="true"></div>
+        <div class="row">
+          <button id="shDown" type="button">Down</button>
+          <button id="shUp" type="button">Up</button>
+          <button id="shGo" class="primary" type="button">Play pattern twice</button>
+        </div>
+        <div class="mono muted" id="shStatus" aria-live="polite"></div>
+      </article>
+    </div>
+  </section>
+
+<!--@after:songpanel-->
+  <section id="songnext" data-tab="songs">
+    <div class="sec-head">
+      <span class="eyebrow">After the three tunes</span>
+      <h2>Songs to look up next</h2>
+      <p>These popular songs use chords you already know. Tap Find tabs and chords to search a tab site for that song, or Watch a lesson for a video. Charts differ between versions, and the key shown can differ too.</p>
+    </div>
+    <div class="song-grid" id="nextSongs"></div>
+    <p class="tip">If a chart uses a chord you do not know yet, or its key does not match, a capo can move it. Pick the easiest version to play, not the most exact one.</p>
+  </section>
+
+<!--@before:log-->
+  <section id="warmup" data-tab="practice">
+    <div class="sec-head">
+      <span class="eyebrow">Practice · Warm-up</span>
+      <h2>Finger warm-up</h2>
+      <p>This exercise builds finger strength and control. Each note is one finger on its own fret, so your hand moves across four different frets, one finger per fret. The number in each box is the fret. The word under it is the finger to use.</p>
+    </div>
+    <div class="panel">
+      <div class="legend"><span class="fd f1"><i></i>fret 1: index</span><span class="fd f2"><i></i>fret 2: middle</span><span class="fd f3"><i></i>fret 3: ring</span><span class="fd f4"><i></i>fret 4: pinky</span></div>
+      <p class="muted" style="margin:0 0 6px">Where your fingers go: one finger in each of the first four frets, side by side. No fret is skipped between fingers.</p>
+      <div class="scroller"><svg viewBox="0 0 360 112" style="width:100%;max-width:420px;height:auto;display:block;margin:0 0 12px" role="img" aria-label="Side view of the first four frets on one string: index on fret 1, middle on fret 2, ring on fret 3, pinky on fret 4, each in its own space between fret wires" font-family="inherit" fill="currentColor">
+        <rect x="20" y="22" width="320" height="52" rx="3" fill="currentColor" opacity=".07"/>
+        <g stroke="currentColor" opacity=".55" stroke-width="2"><line x1="22" y1="22" x2="22" y2="74" stroke-width="6"/><line x1="100" y1="22" x2="100" y2="74"/><line x1="180" y1="22" x2="180" y2="74"/><line x1="260" y1="22" x2="260" y2="74"/><line x1="340" y1="22" x2="340" y2="74"/></g>
+        <line x1="22" y1="48" x2="340" y2="48" stroke="currentColor" opacity=".7" stroke-width="2.5"/>
+        <g text-anchor="middle" font-size="12">
+          <circle cx="61" cy="48" r="14" style="fill:var(--f1)"/><circle cx="140" cy="48" r="14" style="fill:var(--f2)"/><circle cx="220" cy="48" r="14" style="fill:var(--f3)"/><circle cx="300" cy="48" r="14" style="fill:var(--f4)"/>
+          <g style="fill:var(--on-dot)" font-weight="700"><text x="61" y="52.5">1</text><text x="140" y="52.5">2</text><text x="220" y="52.5">3</text><text x="300" y="52.5">4</text></g>
+          <text x="61" y="92">fret 1</text><text x="140" y="92">fret 2</text><text x="220" y="92">fret 3</text><text x="300" y="92">fret 4</text>
+          <text x="22" y="14" font-size="11" opacity=".7">nut</text>
+        </g></svg></div>
+      <div class="scroller"><svg id="wuTab"class="tabsvg" role="img" aria-label="Finger warm-up tab: frets 1 2 3 4 on the high E, B and G strings"></svg></div>
+      <div class="row">
+        <button id="wuPlay" class="primary" type="button">Play melody</button>
+        <label for="wuBpm" class="muted">Speed</label>
+        <input type="range" id="wuBpm" min="40" max="100" value="60">
+        <span class="bpm" id="wuBpmOut">60 bpm</span>
+        <span class="mono muted" id="wuStatus"></span>
+      </div>
+      <ul class="ticks">
+        <li>Press each fret right behind the fret wire with your fingertip. Keep the other fingers hovering close to the strings.</li>
+        <li>Play it slowly and cleanly. Check that each note rings without buzzing.</li>
+        <li>Do two rounds on each string, then rest your hand for a few seconds.</li>
+      </ul>
+    </div>
+  </section>
+
+<!--@after:log-->
+  <section id="howpractice" data-tab="practice">
+    <div class="sec-head">
+      <span class="eyebrow">Practice · Habits</span>
+      <h2>How to practice well</h2>
+    </div>
+    <div class="hold-grid">
+      <article class="panel hold"><h3>Little and often</h3><p>Fifteen minutes every day builds skill faster than one long session each week. Your fingers learn between sessions.</p></article>
+      <article class="panel hold"><h3>Slow is fast</h3><p>Play at a speed where you rarely make mistakes. Mistakes you repeat become habits. Speed comes on its own.</p></article>
+      <article class="panel hold"><h3>Fix one thing</h3><p>When something is hard, isolate it. Practice just the two chords you cannot change between, not the whole song.</p></article>
+      <article class="panel hold"><h3>Keep going on a miss</h3><p>Playing in time through a mistake teaches you to recover. Stopping every time teaches you to stop.</p></article>
+      <article class="panel hold"><h3>Rest is part of it</h3><p>Take short breaks. Hand fatigue is normal, sharp pain is not. Stop if you feel pain, numbness or tingling.</p></article>
+      <article class="panel hold"><h3>Play for fun</h3><p>End every session with something you enjoy, even if it is messy. Enjoying it is what keeps you coming back.</p></article>
+    </div>
+  </section>
+
+  <section id="whatnext" data-tab="practice">
+    <div class="sec-head">
+      <span class="eyebrow">After week 7</span>
+      <h2>What to learn next</h2>
+      <p>Once you can change between the seven chords and play a song start to finish, you have the basics. Good next steps:</p>
+    </div>
+    <div class="panel">
+      <ul class="ticks">
+        <li><strong>Play more songs.</strong> Pick songs from the list in the Songs tab. Each new song is a new rhythm and a new chord order.</li>
+        <li><strong>Learn the F chord and barre chords.</strong> A barre chord uses one finger to press all six strings at once. It takes weeks of practice and is the next big milestone.</li>
+        <li><strong>Learn the pentatonic scale.</strong> A five-note scale used for riffs and solos in most popular music.</li>
+        <li><strong>Try fingerpicking.</strong> Pluck the strings one at a time with your fingers instead of strumming.</li>
+        <li><strong>Consider a lesson.</strong> A teacher can fix posture and technique habits early, even with only a few sessions.</li>
+      </ul>
+    </div>
+  </section>

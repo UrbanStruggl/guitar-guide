@@ -1,0 +1,22 @@
+
+/* ---- tab guide ---- */
+.cmpnum { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 12px; }
+.cmpnum > div { background: var(--surface-2); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; display: grid; gap: 4px; }
+.cmpnum p { color: var(--muted); font-size: 0.95rem; }
+.txsvg { min-width: 560px; width: 100%; height: auto; display: block; }
+.tx-line { stroke: var(--string); stroke-width: 1.2; }
+.tx-bar { stroke: var(--muted); stroke-width: 1.6; }
+.tx-lbl { font-family: var(--font-mono); font-size: 12px; fill: var(--muted); text-anchor: middle; dominant-baseline: central; }
+.tx-note { cursor: pointer; }
+.tx-note rect { fill: var(--surface); stroke: var(--line); stroke-width: 1.4; }
+.tx-note text { font-family: var(--font-mono); font-size: 13px; font-weight: 700; fill: var(--fg); text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.tx-note:hover rect, .tx-note:focus-visible rect { stroke: var(--accent); }
+.tx-note:focus-visible { outline: none; }
+.tx-note.on rect { fill: var(--accent); stroke: var(--accent); }
+.tx-note.on text { fill: var(--on-accent); }
+.tx-col { font-family: var(--font-body); font-size: 11px; fill: var(--muted); text-anchor: middle; }
+.txcard { background: var(--accent-soft); border-radius: 14px; padding: 14px 18px; display: grid; gap: 4px; }
+.txcard p { max-width: 70ch; }
+.txcard b { font-family: var(--font-display); }
+.symtab { min-width: 480px; }
+.symtab td:first-child { font-weight: 700; white-space: nowrap; }

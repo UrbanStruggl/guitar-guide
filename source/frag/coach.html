@@ -1,0 +1,23 @@
+  <section id="today" data-tab="start">
+    <div class="panel coach">
+      <div class="coach-head">
+        <div class="coach-title">
+          <span class="eyebrow" id="coWeek">Week 1</span>
+          <h2>Today's lesson</h2>
+          <p class="muted" id="coSub"></p>
+        </div>
+        <div class="coach-time">
+          <label for="coMin" class="muted">Time today</label>
+          <select id="coMin"><option value="10">10 minutes</option><option value="15">15 minutes</option><option value="20">20 minutes</option><option value="30">30 minutes</option></select>
+        </div>
+      </div>
+      <p class="wkmsg ok" id="coNote" hidden></p>
+      <ol class="coach-steps" id="coSteps"></ol>
+      <div class="meter" aria-hidden="true"><div id="coBar"></div></div>
+      <div class="row between">
+        <span class="mono muted" id="coCount"></span>
+        <a class="btnlink" href="#log">Open the practice timer</a>
+      </div>
+    </div>
+  </section>
+

@@ -1,0 +1,13 @@
+
+/* ---- chord show-me + video links ---- */
+.cd-dot, .cd-fing { transition: opacity 0.3s, transform 0.3s; transform-box: fill-box; transform-origin: center; }
+.cd-dot.pre, .cd-fing.pre { opacity: 0; transform: scale(0.3); }
+.cd-dot.pop { animation: dotpop 0.5s ease-out; }
+@keyframes dotpop { 0% { transform: scale(0.3); } 60% { transform: scale(1.35); } 100% { transform: scale(1); } }
+.showstat { font-size: 0.7rem; color: var(--accent); min-height: 2.4em; line-height: 1.2; text-align: center; }
+.vidlink { font-size: 0.82rem; font-weight: 600; text-align: center; color: var(--accent); text-decoration: none; padding: 5px 0; }
+.vidlink::after { content: " \2197"; }
+.vidlink:hover { text-decoration: underline; }
+.vidlink:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+.vidrow { display: flex; flex-wrap: wrap; gap: 10px 20px; }
+@media (prefers-reduced-motion: reduce) { .cd-dot, .cd-fing { transition: none; } .cd-dot.pop { animation: none; } }

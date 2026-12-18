@@ -1,0 +1,104 @@
+  <section id="tabintro" data-tab="tabs">
+    <div class="sec-head">
+      <span class="eyebrow">Reading tab</span>
+      <h2>How to read guitar tab</h2>
+      <p>Tab is the easiest way to learn a melody on guitar. It is a picture of the neck that tells you exactly which string and which fret to play. You do not need to read music.</p>
+    </div>
+    <div class="hold-grid">
+      <article class="panel hold">
+        <span class="num">1</span>
+        <h3>Six lines are six strings</h3>
+        <p>Each line is a string. The bottom line is the thickest string (low E) and the top line is the thinnest (high E). This matches how the guitar looks when you hold it, with the thickest string closest to your chin. The letters on the left name the strings.</p>
+      </article>
+      <article class="panel hold">
+        <span class="num">2</span>
+        <h3>A number is a fret</h3>
+        <p>The number on a line tells you which fret to press on that string. A 0 means play the string open, with no finger pressing. A 3 means press the third fret.</p>
+      </article>
+      <article class="panel hold">
+        <span class="num">3</span>
+        <h3>Read left to right</h3>
+        <p>Play the notes in order from left to right, just like reading a sentence. Numbers stacked in the same spot are played together, as a chord, in one strum.</p>
+      </article>
+    </div>
+    <div class="panel tip-compare">
+      <h3>Do not mix up the two kinds of numbers</h3>
+      <div class="cmpnum">
+        <div><b>In a chord diagram</b><p>The numbers inside the dots are fingers: 1 index, 2 middle, 3 ring, 4 pinky.</p></div>
+        <div><b>In tab</b><p>The numbers are frets. Tab does not say which finger to use. Choose the finger that is closest to that fret.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tabexplore" data-tab="tabs">
+    <div class="sec-head">
+      <span class="eyebrow">Try it</span>
+      <h2>Tap a number to see what it means</h2>
+      <p>Tap any note below. You will hear it, and the card explains the string, the fret and the note. The last two columns are chords, where you play all the strings together.</p>
+    </div>
+    <div class="panel">
+      <div class="scroller"><svg id="txSvg" class="txsvg" role="group" aria-label="Interactive guitar tab with seven columns"></svg></div>
+      <div class="txcard" id="txCard" aria-live="polite">
+        <span class="eyebrow">Tap a note</span>
+        <p>Pick a number in the tab above.</p>
+      </div>
+      <div class="row">
+        <button id="txPlay" class="primary" type="button">Play left to right</button>
+        <span class="mono muted" id="txStatus"></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="tabsymbols" data-tab="tabs">
+    <div class="sec-head">
+      <span class="eyebrow">Symbols</span>
+      <h2>What the extra marks mean</h2>
+      <p>Most beginner tab is only numbers. You will meet these other marks as you start looking up songs online.</p>
+    </div>
+    <div class="panel">
+      <div class="scroller">
+        <table class="mini symtab">
+          <thead><tr><th>Mark</th><th>Name</th><th>What to do</th></tr></thead>
+          <tbody>
+            <tr><td class="mono">0</td><td>Open string</td><td>Play the string with no finger on it.</td></tr>
+            <tr><td class="mono">x</td><td>Muted string</td><td>Do not let this string ring. Touch it lightly or skip it.</td></tr>
+            <tr><td class="mono">|</td><td>Bar line</td><td>Marks the end of a bar, a group of beats.</td></tr>
+            <tr><td class="mono">h</td><td>Hammer-on</td><td>Play the first note, then press down on the second fret with another finger without picking again. Example: 2h4.</td></tr>
+            <tr><td class="mono">p</td><td>Pull-off</td><td>Play the first note, then lift the finger so the lower note sounds. Example: 4p2.</td></tr>
+            <tr><td class="mono">/ or \</td><td>Slide</td><td>Play the first note, then slide the same finger up (/) or down (\) the string to the second fret.</td></tr>
+            <tr><td class="mono">b</td><td>Bend</td><td>Push the string sideways to raise the pitch.</td></tr>
+            <tr><td class="mono">~</td><td>Vibrato</td><td>Wiggle the finger slightly to make the note shimmer.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tip">Tab shows where to play but only roughly shows timing. Listen to the song while you read it, so you know how long each note lasts. In this guide's tabs, the blue bar under each note shows how long it lasts.</p>
+    </div>
+  </section>
+
+  <section id="tabpractice" data-tab="tabs">
+    <div class="sec-head">
+      <span class="eyebrow">Practice reading</span>
+      <h2>Two short tabs to try</h2>
+      <p>Read the tab, then press Play melody to hear it. Follow along on your own guitar. Each tab has a four-beat count-in.</p>
+    </div>
+    <div class="panel">
+      <h3>1. Six notes on three strings</h3>
+      <p class="muted">The first three notes are open strings (0). Then you press frets 2 and 3.</p>
+      <div class="scroller"><svg id="trTab1" class="tabsvg" role="img" aria-label="Tab exercise: open high E, B and G strings, then G string fret 2, B string fret 3, high E string fret 3"></svg></div>
+      <div class="row">
+        <button id="trPlay1" class="primary" type="button">Play melody</button>
+        <label for="trBpm1" class="muted">Speed</label><input type="range" id="trBpm1" min="40" max="100" value="60"><span class="bpm" id="trOut1">60 bpm</span>
+        <span class="mono muted" id="trSt1"></span>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>2. Mary Had a Little Lamb</h3>
+      <p class="muted">Uses only the G string and the B string. The letters above the notes are the note names.</p>
+      <div class="scroller"><svg id="trTab2" class="tabsvg" role="img" aria-label="Tab for Mary Had a Little Lamb"></svg></div>
+      <div class="row">
+        <button id="trPlay2" class="primary" type="button">Play melody</button>
+        <label for="trBpm2" class="muted">Speed</label><input type="range" id="trBpm2" min="40" max="100" value="60"><span class="bpm" id="trOut2">60 bpm</span>
+        <span class="mono muted" id="trSt2"></span>
+      </div>
+    </div>
+  </section>

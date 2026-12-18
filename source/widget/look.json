@@ -1,0 +1,51 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "A guitar beginner's practice streak in days, this week's focus (Week 1 of 7 plus its name), a button to log a practice session, and the last two weeks of practice days.",
+  "asked": "none",
+  "theme": null,
+  "manner": null,
+  "build": "pushups",
+  "ideas": [
+    {
+      "name": "Fret dots",
+      "body": "count layout: streak number as the hero, the week's focus under it, a grid of the last 14 days as dots, and a log button",
+      "move": "dots",
+      "holds": "each dot is one day, lit when practiced; today is marked; the hero is the streak in days",
+      "own": false,
+      "rows": "no rows, a dot grid",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "String lane",
+      "body": "split layout: six thin lines like strings, the top lines filled by minutes practiced today toward a goal",
+      "move": "lane",
+      "holds": "lines filled equal minutes today out of the goal",
+      "own": false,
+      "rows": "no rows",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Pick plate",
+      "body": "one flat guitar pick shape holding the streak number, the focus beside it",
+      "move": "plate",
+      "holds": "the pick holds the streak in days",
+      "own": false,
+      "rows": "no rows",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Quiet count",
+      "body": "type and one box: streak number, week focus line, and a button",
+      "move": "symbol",
+      "holds": "the number is the streak",
+      "own": false,
+      "rows": "no rows",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}

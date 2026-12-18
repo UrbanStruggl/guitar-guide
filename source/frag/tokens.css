@@ -1,0 +1,56 @@
+/* Layout: walnut stage hero with a tilted guitar, a fretboard-style tab bar, parchment pages with paper-white panels. Brass/amber = action, steel blue = info, wine and olive complete the finger colors. */
+:root {
+  --bg: #eee2cc;
+  --surface: #fcf7ed;
+  --surface-2: #f5ebd7;
+  --fg: #2b1b11;
+  --muted: #6c5844;
+  --line: #dac9ac;
+  --accent: #b2500d;
+  --accent-hi: #cf6a1c;
+  --on-accent: #fff9ee;
+  --accent-soft: #f7dfc2;
+  --hot: #d9801f;
+  --gold-soft: #f3e3ae;
+  --gold-ink: #6a4700;
+  --blue: #245f86;
+  --blue-soft: #d8e7f0;
+  --good: #2d6b3d;
+  --bad: #a8321f;
+  --string: #9b8467;
+  --hero-bg: #2a170d;
+  --hero-fg: #fbf0da;
+  --hero-muted: #dcc7a4;
+  --brass: #efbd63;
+  --sheen: rgba(255, 255, 255, 0.55);
+  --shadow: 0 1px 2px rgba(70, 40, 15, 0.08), 0 14px 30px -16px rgba(70, 40, 15, 0.38);
+  --ring: rgba(178, 80, 13, 0.35);
+  --f1: #b2500d; --f2: #245f86; --f3: #a3264f; --f4: #5d7a22; --on-dot: #ffffff;
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17100a; --surface: #251912; --surface-2: #1d130d; --fg: #f4e8d2; --muted: #bfaa8d; --line: #3e2e21;
+    --accent: #f0a342; --accent-hi: #f7bb64; --on-accent: #2a1704; --accent-soft: #4a3116; --hot: #f0a342;
+    --gold-soft: #3d3210; --gold-ink: #ffd97a; --blue: #84bad9; --blue-soft: #1e3441;
+    --good: #6fd493; --bad: #ff8f7e; --string: #9a8568;
+    --hero-bg: #1f1109; --brass: #f2c36d; --sheen: rgba(255, 235, 200, 0.06);
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 16px 32px -16px rgba(0, 0, 0, 0.7);
+    --ring: rgba(240, 163, 66, 0.4);
+    --f1: #f0a342; --f2: #84bad9; --f3: #ff8fb1; --f4: #a8cf5f; --on-dot: #1c1208;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #17100a; --surface: #251912; --surface-2: #1d130d; --fg: #f4e8d2; --muted: #bfaa8d; --line: #3e2e21;
+  --accent: #f0a342; --accent-hi: #f7bb64; --on-accent: #2a1704; --accent-soft: #4a3116; --hot: #f0a342;
+  --gold-soft: #3d3210; --gold-ink: #ffd97a; --blue: #84bad9; --blue-soft: #1e3441;
+  --good: #6fd493; --bad: #ff8f7e; --string: #9a8568;
+  --hero-bg: #1f1109; --brass: #f2c36d; --sheen: rgba(255, 235, 200, 0.06);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 16px 32px -16px rgba(0, 0, 0, 0.7);
+  --ring: rgba(240, 163, 66, 0.4);
+  --f1: #f0a342; --f2: #84bad9; --f3: #ff8fb1; --f4: #a8cf5f; --on-dot: #1c1208;
+  color-scheme: dark;
+}

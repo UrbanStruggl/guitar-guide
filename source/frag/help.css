@@ -1,0 +1,16 @@
+
+/* ---- help ---- */
+.acc { display: grid; gap: 10px; }
+.acc details { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; box-shadow: var(--shadow); }
+.acc details[open] { border-color: var(--accent); }
+.acc summary h3 { font-size: 1.02rem; font-weight: 600; }
+.acc .ans { margin-top: 10px; display: grid; gap: 8px; font-size: 0.95rem; color: var(--fg); max-width: 70ch; }
+.acc .ans ul { margin: 0; padding-left: 1.2rem; display: grid; gap: 4px; }
+input[type="search"] { font: inherit; color: var(--fg); background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; min-width: 0; flex: 1 1 220px; }
+.gloss { margin: 0; display: grid; gap: 0; }
+.gloss div { display: grid; grid-template-columns: minmax(0, 150px) minmax(0, 1fr); gap: 14px; padding: 12px 0; border-top: 1px solid var(--line); }
+.gloss div:first-child { border-top: 0; }
+.gloss dt { font-family: var(--font-display); font-weight: 800; }
+.gloss dd { margin: 0; color: var(--muted); font-size: 0.95rem; }
+@media (max-width: 560px) { .gloss div { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
+.safe { border-left: 4px solid var(--hot); }

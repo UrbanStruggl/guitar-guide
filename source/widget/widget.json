@@ -1,0 +1,17 @@
+{"harness": "2.0", "platform": "android", 
+  "name": "Guitar Practice",
+  "prompt": "Make a Home screen widget for my guitar learning guide: my practice streak, this week's focus, and a button to log a practice session.",
+  "look": {
+    "level": 3,
+    "style": "Fret dots",
+    "move": "dots",
+    "idea": "How many days in a row you practiced",
+    "hero": "The streak in days over a dot grid of recent days",
+    "palette": "warm tan ground, espresso ink, amber accent; deep brown in dark mode",
+    "type": "default, hero 34 Bold, words 15 and 13",
+    "archetype": "dots"
+  },
+  "hosts": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }]
+}
