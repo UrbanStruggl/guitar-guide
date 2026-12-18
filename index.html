@@ -400,6 +400,10 @@ footer { color: var(--muted); font-size: 0.85rem; max-width: 65ch; }
 .song-links { margin-top: auto; padding-top: 6px; display: grid; gap: 6px; justify-items: stretch; }
 .song-links .btnlink { text-align: center; }
 .song-links .btnlink::after { content: " \2197"; }
+.alpha-hint { display: none; margin: 6px 0 0; font-size: 0.85rem; }
+@media (max-width: 720px) { .alpha-hint { display: block; } }
+/* narrow phones: let a menu take its own full line instead of being cut off beside its label */
+@media (max-width: 420px) { .row > select { flex: 1 1 12em; } }
 
 /* ---- help ---- */
 .acc { display: grid; gap: 10px; }
@@ -469,6 +473,12 @@ input[type="search"] { font: inherit; color: var(--fg); background: var(--surfac
 .wkcount { margin-top: 10px; font-size: 0.78rem; color: var(--muted); }
 @media (max-width: 520px) { .coach-steps li { grid-template-columns: minmax(0, 1fr); } .coach-steps a { padding-left: 32px; } }
 .wkmsg a { color: var(--accent); font-weight: 700; }
+/* narrow phones: title gets the full width, the minutes chip moves under it */
+@media (max-width: 420px) {
+  .coach-steps label { flex-wrap: wrap; row-gap: 6px; }
+  .coach-steps .t { flex: 1 1 calc(100% - 44px); order: 1; }
+  .coach-steps .mins { order: 2; margin-left: 32px; }
+}
 
 /* ---- chord show-me + video links ---- */
 .cd-dot, .cd-fing { transition: opacity 0.3s, transform 0.3s; transform-box: fill-box; transform-origin: center; }
@@ -985,6 +995,7 @@ footer p { max-width: 60ch; }
     <div class="panel">
       <p class="muted" style="font-size:0.95rem">Each button below is one fret on the A string. Fret 0 is the open string. Each fret up is one step higher. Tap them in order to hear the notes climb.</p>
       <div class="alpha-wrap"><div class="alpha" id="alphaStrip" role="group" aria-label="Notes on the A string from the open string to fret 12"></div></div>
+      <p class="alpha-hint muted">Swipe sideways to see all 13 notes.</p>
       <div class="row">
         <button id="alphaRun" type="button" class="primary">Play all 13 in a row</button>
         <span class="mono muted" id="alphaOut">Tap a note</span>
@@ -1782,8 +1793,8 @@ footer p { max-width: 60ch; }
     { name: "When the Saints (week 5 song)", chords: ["G", "G", "G", "D", "G", "C", "D", "G"] }
   ];
   var PATS = [
-    { name: "Down on every beat (easiest)", steps: ["D", "", "D", "", "D", "", "D", ""] },
-    { name: "Down, down-up, up-down-up", steps: ["D", "", "D", "U", "", "U", "D", "U"] },
+    { name: "Downs only (easiest)", steps: ["D", "", "D", "", "D", "", "D", ""] },
+    { name: "D, DU, UDU (folk strum)", steps: ["D", "", "D", "U", "", "U", "D", "U"] },
     { name: "Steady down-up", steps: ["D", "U", "D", "U", "D", "U", "D", "U"] }
   ];
   var COUNTS = ["1", "&", "2", "&", "3", "&", "4", "&"];
