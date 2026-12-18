@@ -604,6 +604,7 @@ footer p { max-width: 60ch; }
 /* ================= WARM MODERN (layered on top of the warm studio theme) =================
    Clean sans-serif headings, crisp cards with soft shadows, solid buttons.
    Keeps the warm colours and the wood grain in the header; drops the paper texture. */
+:root { --font-display: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
 body { background-image: none; -webkit-font-smoothing: antialiased; }
 h1, h2, h3, .chord .nm, .sec-head h2 { font-family: var(--font-body); letter-spacing: -0.025em; }
 h2, .sec-head h2 { font-weight: 800; }
@@ -637,6 +638,22 @@ button.primary, .btnlink { background: var(--accent); border-color: var(--accent
 :root[data-theme="light"] body { background: linear-gradient(180deg, #f7f1e7, #efe6d6) fixed; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --surface-3: #2c1f16; } }
 :root[data-theme="dark"] { --surface-3: #2c1f16; }
+
+/* ---- chord diagrams: bolder, cleaner ---- */
+.chord svg { max-width: 150px; }
+.barcard svg { max-width: 108px; }
+.cd-board { fill: var(--surface-2); stroke: var(--line); stroke-width: 1; }
+.cd-fret { stroke: var(--muted); stroke-width: 1.8; stroke-linecap: round; opacity: 0.75; }
+.cd-nut { stroke: var(--fg); stroke-width: 5.5; stroke-linecap: round; }
+.cd-str { stroke: var(--fg); stroke-linecap: round; }
+.cd-str[data-s="0"] { stroke-width: 2.4; } .cd-str[data-s="1"] { stroke-width: 2.1; } .cd-str[data-s="2"] { stroke-width: 1.8; }
+.cd-str[data-s="3"] { stroke-width: 1.5; } .cd-str[data-s="4"] { stroke-width: 1.25; } .cd-str[data-s="5"] { stroke-width: 1.05; }
+.cd-str.hl { stroke: var(--hot); stroke-width: 4; }
+.cd-dot { r: 8.6px; stroke: var(--surface); stroke-width: 1.6; filter: drop-shadow(0 1.5px 1.5px rgba(0, 0, 0, 0.22)); }
+.cd-fing { font-family: var(--font-body); font-size: 11.5px; font-weight: 800; }
+.cd-fn { font-family: var(--font-body); font-size: 9.5px; font-weight: 600; }
+.cd-mark { stroke-width: 2; r: 4.6px; }
+.cd-x { stroke-width: 2.2; stroke-linecap: round; stroke: var(--muted); }
 </style>
 
 <div class="wrap">
@@ -1642,6 +1659,7 @@ button.primary, .btnlink { background: var(--accent); border-color: var(--accent
     var ch = CHORDS[name], w = 128, h = 150, x0 = 24, y0 = 34, sp = 16, fh = 22, nf = 4, i;
     function X(k) { return x0 + sp * (lefty ? 5 - k : k); }
     var s = '<svg viewBox="0 0 ' + w + ' ' + h + '" role="img" aria-label="' + name + ' chord diagram">';
+    s += '<rect class="cd-board" x="' + (x0 - 6) + '" y="' + y0 + '" width="' + (sp * 5 + 12) + '" height="' + (fh * nf + 4) + '" rx="5"/>';
     s += '<line class="cd-nut" x1="' + x0 + '" y1="' + y0 + '" x2="' + (x0 + sp * 5) + '" y2="' + y0 + '"/>';
     for (i = 1; i <= nf; i++) s += '<line class="cd-fret" x1="' + x0 + '" y1="' + (y0 + fh * i) + '" x2="' + (x0 + sp * 5) + '" y2="' + (y0 + fh * i) + '"/>';
     var lx = lefty ? 8 : x0 + sp * 5 + 14;

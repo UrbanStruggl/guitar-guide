@@ -182,5 +182,10 @@ rep("""'"><text class="tb-name" x="' + cx + '" y="' + (top2 - 8) + '">' + nt.n +
 rep('{ name: "Down on every beat (easiest)",', '{ name: "Downs only (easiest)",')
 rep('{ name: "Down, down-up, up-down-up",', '{ name: "D, DU, UDU (folk strum)",')
 
+# ---------------------------------------------------------------- chord diagrams: fretboard backing behind the grid
+rep("""    s += '<line class="cd-nut" x1="'""",
+    """    s += '<rect class="cd-board" x="' + (x0 - 6) + '" y="' + y0 + '" width="' + (sp * 5 + 12) + '" height="' + (fh * nf + 4) + '" rx="5"/>';
+    s += '<line class="cd-nut" x1="'""")
+
 open(BASE + "/first-six-weeks.html", "w").write(s)
 print("built", len(s))
