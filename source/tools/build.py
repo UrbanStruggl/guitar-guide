@@ -192,7 +192,12 @@ _sw = open(os.path.join(os.path.dirname(BASE), "sw.js")).read()
 _m = re.search(r"guitar-v(\d+)", _sw)
 assert _m, "no guitar-vN cache name in sw.js"
 VERSION = _m.group(1)
-rep('<header class="hero">', '<header class="hero">\n    <span class="ver" title="Version ' + VERSION + '">v' + VERSION + '</span>')
+rep('<header class="hero">', '<header class="hero">\n    <span class="verbar"><span class="ver" title="Version ' + VERSION + '">v' + VERSION + '</span></span>')
+
+# ---------------------------------------------------------------- standard page header: doctype, text encoding, phone layout
+assert not s.lstrip().lower().startswith("<!doctype")
+s = ('<!DOCTYPE html>\n<html lang="en">\n<meta charset="utf-8">\n'
+     '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n') + s
 
 open(BASE + "/first-six-weeks.html", "w").write(s)
 print("built", len(s))
