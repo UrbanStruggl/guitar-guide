@@ -48,3 +48,7 @@
 .song-links { margin-top: auto; padding-top: 6px; display: grid; gap: 6px; justify-items: stretch; }
 .song-links .btnlink { text-align: center; }
 .song-links .btnlink::after { content: " \2197"; }
+.alpha-hint { display: none; margin: 6px 0 0; font-size: 0.85rem; }
+@media (max-width: 720px) { .alpha-hint { display: block; } }
+/* narrow phones: let a menu take its own full line instead of being cut off beside its label */
+@media (max-width: 420px) { .row > select { flex: 1 1 12em; } }

@@ -178,5 +178,9 @@ rep("var p = cfg.pos[n];", "var p = (cfg.rowPos ? cfg.rowPos[r] : cfg.pos)[n];")
 rep("""'"><text class="tb-name" x="' + cx + '" y="' + (top2 - 8) + '">' + nt.n + '</text>' +""",
     """'">' + (cfg.noName ? '' : '<text class="tb-name" x="' + cx + '" y="' + (top2 - 8) + '">' + nt.n + '</text>') +""")
 
+# ---------------------------------------------------------------- short pattern name so it fits a 320px phone
+rep('{ name: "Down on every beat (easiest)",', '{ name: "Downs only (easiest)",')
+rep('{ name: "Down, down-up, up-down-up",', '{ name: "D, DU, UDU (folk strum)",')
+
 open(BASE + "/first-six-weeks.html", "w").write(s)
 print("built", len(s))
