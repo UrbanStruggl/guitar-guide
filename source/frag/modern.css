@@ -1,0 +1,36 @@
+/* ================= WARM MODERN (layered on top of the warm studio theme) =================
+   Clean sans-serif headings, crisp cards with soft shadows, solid buttons.
+   Keeps the warm colours and the wood grain in the header; drops the paper texture. */
+body { background-image: none; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, .chord .nm, .sec-head h2 { font-family: var(--font-body); letter-spacing: -0.025em; }
+h2, .sec-head h2 { font-weight: 800; }
+.eyebrow { letter-spacing: 0.14em; font-weight: 600; }
+.sec-head .eyebrow::before { background: var(--accent); }
+
+.panel, .path-card { border-radius: 20px; background-image: none; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.chord { border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); }
+button { border-radius: 12px; box-shadow: none; font-weight: 600; }
+button:hover { transform: translateY(-1px); }
+button.primary, .btnlink { background: var(--accent); border-color: var(--accent); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 8px 20px -8px var(--accent); filter: none; }
+.coach-steps li { background: var(--surface-2); border-color: transparent; border-radius: 14px; transition: background 0.15s, transform 0.15s; }
+.coach-steps li:hover { background: var(--surface-3); transform: translateX(2px); }
+.coach-steps .mins { font-weight: 600; }
+
+/* header: wood grain stays, fret lines go, glow sized to the screen */
+.hero::after { display: none; }
+.hero { background: radial-gradient(closest-side circle at 80% 45%, rgba(240, 163, 66, 0.36), transparent 100%), linear-gradient(135deg, #3a2216, #1d0f08); }
+.hero h1 { font-family: var(--font-body); font-weight: 800; letter-spacing: -0.04em; }
+.chip { border-radius: 999px; backdrop-filter: blur(8px); }
+
+/* tab bar: solid espresso strip, flat amber pill */
+.topbar { background: rgba(42, 23, 13, 0.92); backdrop-filter: blur(14px); border: none; }
+.tabs a[aria-current="page"] { background: #f0a342; box-shadow: none; }
+
+/* light colours: a little brighter and cleaner than the parchment */
+:root { --surface-3: #efe5d2; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --bg: #f4ede1; --surface: #fffcf6; --surface-2: #f6efe2; --line: #e7dccb; --shadow: 0 1px 2px rgba(60, 35, 15, 0.06), 0 14px 34px -18px rgba(60, 35, 15, 0.3); } }
+:root[data-theme="light"] { --bg: #f4ede1; --surface: #fffcf6; --surface-2: #f6efe2; --line: #e7dccb; --shadow: 0 1px 2px rgba(60, 35, 15, 0.06), 0 14px 34px -18px rgba(60, 35, 15, 0.3); }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) body { background: linear-gradient(180deg, #f7f1e7, #efe6d6) fixed; } }
+:root[data-theme="light"] body { background: linear-gradient(180deg, #f7f1e7, #efe6d6) fixed; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --surface-3: #2c1f16; } }
+:root[data-theme="dark"] { --surface-3: #2c1f16; }

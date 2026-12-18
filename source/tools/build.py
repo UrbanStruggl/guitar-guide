@@ -82,7 +82,7 @@ rep("<h1>First Seven Weeks of Guitar</h1>", "<h1>First Seven Weeks <span>of Guit
 rep('stop-color="#3b2318"', 'stop-color="#52301c"'); rep('stop-color="#25150d"', 'stop-color="#2a160c"')
 
 # ---------------------------------------------------------------- css
-css = frag("start.css") + frag("learnplay.css") + frag("practice.css") + frag("help.css") + frag("tabs.css") + frag("coach.css") + frag("chordanim.css") + frag("theme.css").replace("{{WOOD}}", WOOD).replace("{{PAPER}}", PAPER)
+css = frag("start.css") + frag("learnplay.css") + frag("practice.css") + frag("help.css") + frag("tabs.css") + frag("coach.css") + frag("chordanim.css") + frag("theme.css").replace("{{WOOD}}", WOOD).replace("{{PAPER}}", PAPER) + frag("modern.css")
 rep("</style>", css + "</style>")
 
 # ---------------------------------------------------------------- js: setTab + hooks
