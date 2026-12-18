@@ -25,4 +25,4 @@ This reads `backup-v8-published.html` (the base page) and the pieces in `frag/`,
 - Progress is saved only in the browser (`localStorage` keys start with `g6-`).
 - Sound is synthesised in the page (no audio files).
 - Dec 2026: "Warm modern" restyle (`frag/modern.css`, loaded last): sans-serif headings, crisp cards, solid buttons, no paper texture. Wood grain kept in the header only.
-- When `index.html` changes, bump the cache name in `sw.js` (`guitar-vN`) so installed apps update.
+- When `index.html` changes, bump the cache name in `sw.js` (`guitar-vN`) BEFORE running the build. The build reads that number and shows it as the version tag (vN) in the top-left of the header, so the tag always matches what installed apps have.

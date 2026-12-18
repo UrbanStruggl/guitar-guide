@@ -654,10 +654,16 @@ button.primary, .btnlink { background: var(--accent); border-color: var(--accent
 .cd-fn { font-family: var(--font-body); font-size: 9.5px; font-weight: 600; }
 .cd-mark { stroke-width: 2; r: 4.6px; }
 .cd-x { stroke-width: 2.2; stroke-linecap: round; stroke: var(--muted); }
+
+/* ---- version tag, top-left of the header (number comes from sw.js) ---- */
+.hero .ver { position: absolute; top: 14px; left: 18px; z-index: 2; font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.04em;
+  color: var(--hero-muted); background: rgba(255, 233, 190, 0.08); border: 1px solid rgba(239, 189, 99, 0.3); border-radius: 999px; padding: 1px 8px; line-height: 1.5; }
+@media (max-width: 640px) { .hero { padding-top: 40px; } .hero .ver { top: 12px; left: 20px; font-size: 0.62rem; } }
 </style>
 
 <div class="wrap">
   <header class="hero">
+    <span class="ver" title="Version 5">v5</span>
     <div class="hero-text">
       <span class="eyebrow">Acoustic guitar · from zero</span>
       <h1>First Seven Weeks <span>of Guitar</span></h1>

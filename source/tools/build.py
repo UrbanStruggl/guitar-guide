@@ -187,5 +187,12 @@ rep("""    s += '<line class="cd-nut" x1="'""",
     """    s += '<rect class="cd-board" x="' + (x0 - 6) + '" y="' + y0 + '" width="' + (sp * 5 + 12) + '" height="' + (fh * nf + 4) + '" rx="5"/>';
     s += '<line class="cd-nut" x1="'""")
 
+# ---------------------------------------------------------------- version tag in the header, read from the app's cache name in ../sw.js
+_sw = open(os.path.join(os.path.dirname(BASE), "sw.js")).read()
+_m = re.search(r"guitar-v(\d+)", _sw)
+assert _m, "no guitar-vN cache name in sw.js"
+VERSION = _m.group(1)
+rep('<header class="hero">', '<header class="hero">\n    <span class="ver" title="Version ' + VERSION + '">v' + VERSION + '</span>')
+
 open(BASE + "/first-six-weeks.html", "w").write(s)
 print("built", len(s))
